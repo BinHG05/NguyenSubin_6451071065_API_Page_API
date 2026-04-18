@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>artifacts\obj\</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>artifacts\obj\</MSBuildProjectExtensionsPath>
+    <BaseOutputPath>artifacts\bin\</BaseOutputPath>
+  </PropertyGroup>
+</Project>

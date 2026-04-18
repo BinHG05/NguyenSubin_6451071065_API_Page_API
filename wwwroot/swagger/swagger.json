@@ -1,0 +1,70 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Page API",
+    "description": "Endpoints cho Page Graph API (/{page-id}/...)",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/page/{pageId}": {
+      "get": {
+        "tags": ["Page API"],
+        "parameters": [ { "name": "pageId", "in": "path", "required": true, "schema": { "type": "string" } } ],
+        "responses": { "200": { "description": "Success" } }
+      }
+    },
+    "/api/page/{pageId}/posts": {
+      "get": {
+        "tags": ["Page API"],
+        "parameters": [ { "name": "pageId", "in": "path", "required": true, "schema": { "type": "string" } } ],
+        "responses": { "200": { "description": "Success" } }
+      },
+      "post": {
+        "tags": ["Page API"],
+        "parameters": [ { "name": "pageId", "in": "path", "required": true, "schema": { "type": "string" } } ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": { "message": { "type": "string" }, "link": { "type": "string" } }
+              }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Success" } }
+      }
+    },
+    "/api/page/post/{postId}": {
+      "delete": {
+        "tags": ["Page API"],
+        "parameters": [ { "name": "postId", "in": "path", "required": true, "schema": { "type": "string" } } ],
+        "responses": { "200": { "description": "Success" } }
+      }
+    },
+    "/api/page/{pageId}/insights": {
+      "get": {
+        "tags": ["Page API"],
+        "parameters": [ 
+          { "name": "pageId", "in": "path", "required": true, "schema": { "type": "string" } },
+          { "name": "metrics", "in": "query", "required": false, "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Success" } }
+      }
+    },
+    "/api/page/post/{postId}/comments": {
+      "get": {
+        "tags": ["Page API"],
+        "parameters": [ { "name": "postId", "in": "path", "required": true, "schema": { "type": "string" } } ],
+        "responses": { "200": { "description": "Success" } }
+      }
+    },
+    "/api/page/post/{postId}/likes": {
+      "get": {
+        "tags": ["Page API"],
+        "parameters": [ { "name": "postId", "in": "path", "required": true, "schema": { "type": "string" } } ],
+        "responses": { "200": { "description": "Success" } }
+      }
+    }
+  }
+}

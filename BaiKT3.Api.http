@@ -1,0 +1,33 @@
+@BaiKT3_Api_HostAddress = http://localhost:5261
+@pageId = 1029208276949641
+@postId = YOUR_POST_ID
+
+### 1. Lay thong tin Page
+GET {{BaiKT3_Api_HostAddress}}/api/page/{{pageId}}
+
+### 2. Lay danh sach bai viet
+GET {{BaiKT3_Api_HostAddress}}/api/page/{{pageId}}/posts
+
+### 3. Dang bai viet moi
+POST {{BaiKT3_Api_HostAddress}}/api/page/{{pageId}}/posts
+Content-Type: application/json
+
+{
+  "message": "Bai viet duoc dang tu ASP.NET Core Web API",
+  "link": "https://developers.facebook.com/"
+}
+
+### 4. Xoa bai viet
+DELETE {{BaiKT3_Api_HostAddress}}/api/page/post/{{postId}}
+
+### 5. Lay comment cua bai viet
+GET {{BaiKT3_Api_HostAddress}}/api/page/post/{{postId}}/comments
+
+### 6. Lay like cua bai viet
+GET {{BaiKT3_Api_HostAddress}}/api/page/post/{{postId}}/likes
+
+### 7. Lay insights cua Page
+GET {{BaiKT3_Api_HostAddress}}/api/page/{{pageId}}/insights
+
+### 8. Lay insights voi metric tuy chinh
+GET {{BaiKT3_Api_HostAddress}}/api/page/{{pageId}}/insights?metrics=page_impressions,page_engaged_users,page_follows
